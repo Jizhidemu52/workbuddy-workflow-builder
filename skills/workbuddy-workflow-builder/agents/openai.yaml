@@ -1,0 +1,4 @@
+interface:
+  display_name: "WorkBuddy 工作流构建器"
+  short_description: "在 Codex 中生成可安装的 WorkBuddy 工作流"
+  default_prompt: "使用 $workbuddy-workflow-builder 为我制作一个 WorkBuddy 工作流。"
